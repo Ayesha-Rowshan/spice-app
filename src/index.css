@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-spice-red: #8B0000;
+  --color-spice-saffron: #F4C430;
+  --color-spice-turmeric: #FFC30B;
+  --color-spice-gold: #D4AF37;
+  --color-spice-brown: #654321;
+  --color-spice-dark: #1A0F0A;
+
+  --background-image-spice-gradient: linear-gradient(to right, #8B0000, #F4C430);
+}
+
+:root {
+  background-color: #1A0F0A;
+  color: #fff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.spice-shadow {
+  box-shadow: 0 10px 30px -10px rgba(139, 0, 0, 0.5);
+}
+
+.text-gradient {
+  background: linear-gradient(to right, #F4C430, #D4AF37, #FFC30B);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
